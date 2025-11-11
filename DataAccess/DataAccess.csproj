@@ -42,11 +42,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Account.cs" />
+    <Compile Include="AccountDA.cs" />
+    <Compile Include="BillDetails.cs" />
+    <Compile Include="BillDetailsDA.cs" />
+    <Compile Include="Bills.cs" />
+    <Compile Include="BillsDA.cs" />
     <Compile Include="Category.cs" />
     <Compile Include="CategoryDA.cs" />
     <Compile Include="Food.cs" />
     <Compile Include="FoodDA.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Role.cs" />
+    <Compile Include="RoleAccount.cs" />
+    <Compile Include="RoleAccountDA.cs" />
+    <Compile Include="RoleDA.cs" />
+    <Compile Include="Table.cs" />
+    <Compile Include="TableDA.cs" />
     <Compile Include="Ultilities.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

@@ -41,9 +41,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AccountBL.cs" />
+    <Compile Include="BillDetailsBL.cs" />
+    <Compile Include="BillsBL.cs" />
     <Compile Include="CategoryBL.cs" />
     <Compile Include="FoodBL.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RoleAccountBL.cs" />
+    <Compile Include="RoleBL.cs" />
+    <Compile Include="TableBL.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DataAccess\DataAccess.csproj">
